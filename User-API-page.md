@@ -48,13 +48,13 @@
   ```
 
 ***
-**User Login**
+**Join User**
 ----
   Returns json data about a single user.
 
 * **URL**
 
-  /api/login
+  /api/joinUser
 
 * **Method:**
 
@@ -64,7 +64,7 @@
 
   **Required:**
  
-   `user_number=[String]`
+   `{user_number:[String], auth_key:[String], memberNo:[String]}`
 
 * **Success Response:**
 
