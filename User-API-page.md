@@ -80,14 +80,14 @@
     * ***status:*** fail<br />
     * ***message:*** `인증번호가 다릅니다.`
 
-OR
+  OR
 
   * **resultmodel**
 
     * ***status:*** fail<br />
     * ***message:*** `이미 회원 가입된 계정입니다.`
 
-OR
+  OR
 
   * **resultmodel**
 
