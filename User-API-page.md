@@ -50,7 +50,7 @@
 ***
 **Join User**
 ----
-  Returns json data about a single user.
+  Returns json data after try to add new User.
 
 * **URL**
 
