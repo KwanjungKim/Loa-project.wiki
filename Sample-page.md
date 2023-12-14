@@ -4,11 +4,11 @@
 
 * **URL**
 
-  /users/:id
+  /api/login
 
 * **Method:**
 
-  `GET`
+  `POST`
   
 *  **URL Params**
 
