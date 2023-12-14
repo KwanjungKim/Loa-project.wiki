@@ -68,21 +68,31 @@
 
 * **Success Response:**
 
-  * **character_name:** `character_name=[String]`
-
   * **resultmodel**
 
     * ***status:*** success <br />
-    * ***message:*** `로그인되었습니다.`
+    * ***message:*** `회원가입되었습니다.`
  
 * **Error Response:**
-
-  * **character_name:** `character_name=null`
 
   * **resultmodel**
 
     * ***status:*** fail<br />
-    * ***message:*** `회원가입이 필요합니다.`
+    * ***message:*** `인증번호가 다릅니다.`
+
+OR
+
+  * **resultmodel**
+
+    * ***status:*** fail<br />
+    * ***message:*** `이미 회원 가입된 계정입니다.`
+
+OR
+
+  * **resultmodel**
+
+    * ***status:*** fail<br />
+    * ***message:*** `서버오류입니다.`
 
 * **Sample Call:** 이 부분 수정좀
 
