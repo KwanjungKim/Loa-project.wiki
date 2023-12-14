@@ -22,8 +22,12 @@
 
 * **Success Response:**
 
-  * **status:** success <br />
-    **Content:** `{ id : 12, name : "Michael Bloom" }`
+  * **character_name:** `character_name=[String]`
+
+  * **resultmodel**
+
+    * ***status:*** success <br />
+    * ***message:*** `로그인되었습니다.`
  
 * **Error Response:**
 
