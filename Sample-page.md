@@ -9,10 +9,6 @@
 * **Method:**
 
   `POST`
-  
-*  **URL Params**
-
-   NONE
 
 * **Data Params**
 
@@ -31,9 +27,12 @@
  
 * **Error Response:**
 
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ error : "User doesn't exist" }`
+  * **character_name:** `character_name=null`
 
+  * **resultmodel**
+
+    * ***status:*** fail<br />
+    * ***message:*** `회원가입이 필요합니다.`
   OR
 
   * **Code:** 401 UNAUTHORIZED <br />
