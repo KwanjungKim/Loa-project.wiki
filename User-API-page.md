@@ -23,7 +23,7 @@
   * **resultmodel**
 
     * ***status:*** success <br />
-    * ***message:*** `로그인되었습니다.`
+    * ***Content:*** `{message:로그인되었습니다.}`
  
 * **Error Response:**
 
@@ -32,7 +32,7 @@
   * **resultmodel**
 
     * ***status:*** fail<br />
-    * ***message:*** `회원가입이 필요합니다.`
+    * ***Content:*** `{message:회원가입이 필요합니다.}`
 
 * **Sample Call:** 이 부분 수정좀
 
