@@ -33,12 +33,8 @@
 
     * ***status:*** fail<br />
     * ***message:*** `회원가입이 필요합니다.`
-  OR
 
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "You are unauthorized to make this request." }`
-
-* **Sample Call:**
+* **Sample Call:** 이 부분 수정좀
 
   ```javascript
     $.ajax({
