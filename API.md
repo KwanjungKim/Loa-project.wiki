@@ -1,49 +1,45 @@
-**User Login**
-----
-  Returns json data about a single user.
+# user
 
-* **URL**
+## 로그인
 
-  /api/login
+회원 정보를 반환한다.
 
-* **Method:**
+#### 1. URL
 
-  `POST`
+&nbsp;&nbsp;&nbsp;&nbsp;/api/login
 
-* **Data Params**
+#### 2. Method
 
-  **Required:** `user_number=[String]`
+&nbsp;&nbsp;&nbsp;&nbsp;`POST`
 
-* **Success Response:**
+#### 3. Data Params
 
-  * **character_name:** `character_name=[String]`
+| key | type |
+| --- | --- |
+| user_name (required) | String |
 
-  * **resultmodel**
+#### 4. Response Data (Success)
 
-    * ***status:*** success <br />
-    * ***message:*** `로그인되었습니다.`
- 
-* **Error Response:**
+| key | type | value |
+| --- | --- | --- |
+| character_name | string OR null | 로그인 실패 시 null |
+| resultmodel | object | |
+| resultmodel.status | string | "success" (성공 시)<br />"fail" (실패 시) |
+| resultmodel.message | string | "로그인되었습니다." (성공 시)<br />"회원가입이 필요합니다." |
 
-  * **character_name:** `character_name=null`
+#### 5. Sample Call
 
-  * **resultmodel**
-
-    * ***status:*** fail<br />
-    * ***message:*** `회원가입이 필요합니다.`
-
-* **Sample Call:** 이 부분 수정좀
-
-  ```javascript
-    $.ajax({
-      url: "/users/1",
-      dataType: "json",
-      type : "GET",
-      success : function(r) {
-        console.log(r);
-      }
-    });
-  ```
+```javascript
+fetch(
+  "/api/login",
+  {
+    method: "POST",
+    headers: {
+      Content-Type: "application/json",
+    },
+    body: JSON.stringify({ user_name: "abc" })
+  }
+);
 
 ***
 **Join User**
