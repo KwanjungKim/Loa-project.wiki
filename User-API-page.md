@@ -12,9 +12,7 @@
 
 * **Data Params**
 
-  **Required:**
- 
-   `user_number=[String]`
+  **Required:** `user_number=[String]`
 
 * **Success Response:**
 
