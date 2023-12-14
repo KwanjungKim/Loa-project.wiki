@@ -12,20 +12,20 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;`POST`
 
-#### 3. Data Params
+#### 3. Request Params
 
 | key | type |
 | --- | --- |
-| user_name (required) | String |
+| user_name | String (required) |
 
-#### 4. Response Data (Success)
+#### 4. Response Data
 
 | key | type | value |
 | --- | --- | --- |
-| character_name | string OR null | 로그인 실패 시 null |
-| resultmodel | object | |
-| resultmodel.status | string | "success" (성공 시)<br />"fail" (실패 시) |
-| resultmodel.message | string | "로그인되었습니다." (성공 시)<br />"회원가입이 필요합니다." |
+| character_name | String OR Null | 로그인 실패 시 null |
+| resultmodel | Object | |
+| resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
+| resultmodel.message | String | "로그인되었습니다." (성공 시)<br />"회원가입이 필요합니다." |
 
 #### 5. Sample Call
 
@@ -40,61 +40,47 @@ fetch(
     body: JSON.stringify({ user_name: "abc" })
   }
 );
+```
 
-***
-**Join User**
-----
-  Returns json data after try to add new User.
+## 회원가입
 
-* **URL**
+새로운 유저 정보를 생성한다.
 
-  /api/joinUser
+#### 1. URL
 
-* **Method:**
+&nbsp;&nbsp;&nbsp;&nbsp;/api/joinUser
 
-  `POST`
+#### 2. Method
 
-* **Data Params**
+&nbsp;&nbsp;&nbsp;&nbsp;`POST`
 
-  **Required:** `{user_number:[String], auth_key:[String], memberNo:[String]}`
+#### 3. Request Params
 
-* **Success Response:**
+| key | type |
+| --- | --- |
+| user_name | String (required) |
+| auth_key | String (required) |
+| memberNo | String (required) |
 
-  * **resultmodel**
+#### 4. Response Data
 
-    * ***status:*** success <br />
-    * ***message:*** `회원가입되었습니다.`
- 
-* **Error Response:**
+| key | type | value |
+| --- | --- | --- |
+| resultmodel | Object | |
+| resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
+| resultmodel.message | String | "회원가입되었습니다." (성공 시)<br />"인증번호가 다릅니다."<br />"이미 회원 가입된 계정입니다."<br />"서버오류입니다." |
 
-  * **resultmodel**
+#### 5. Sample Call
 
-    * ***status:*** fail<br />
-    * ***message:*** `인증번호가 다릅니다.`
-
-  OR
-
-  * **resultmodel**
-
-    * ***status:*** fail<br />
-    * ***message:*** `이미 회원 가입된 계정입니다.`
-
-  OR
-
-  * **resultmodel**
-
-    * ***status:*** fail<br />
-    * ***message:*** `서버오류입니다.`
-
-* **Sample Call:** 이 부분 수정좀
-
-  ```javascript
-    $.ajax({
-      url: "/users/1",
-      dataType: "json",
-      type : "GET",
-      success : function(r) {
-        console.log(r);
-      }
-    });
-  ```
+```javascript
+fetch(
+  "/api/joinUser",
+  {
+    method: "POST",
+    headers: {
+      Content-Type: "application/json",
+    },
+    body: JSON.stringify({ user_name: "abc", auth_key: "123aa", memberNo: "3322" })
+  }
+);
+```
