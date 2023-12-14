@@ -60,9 +60,7 @@
 
 * **Data Params**
 
-  **Required:**
- 
-   `{user_number:[String], auth_key:[String], memberNo:[String]}`
+  **Required:** `{user_number:[String], auth_key:[String], memberNo:[String]}`
 
 * **Success Response:**
 
