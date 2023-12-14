@@ -12,17 +12,17 @@
   
 *  **URL Params**
 
-   **Required:**
- 
-   `id=[integer]`
+   NONE
 
 * **Data Params**
 
-  None
+  **Required:**
+ 
+   `user_number=[String]`
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **status:** success <br />
     **Content:** `{ id : 12, name : "Michael Bloom" }`
  
 * **Error Response:**
