@@ -1,1 +1,1 @@
-Welcome to the Loa-project wiki!
+Loa-in Wiki
