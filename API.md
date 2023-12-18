@@ -6,7 +6,7 @@
 
 #### 1. URL
 
-&nbsp;&nbsp;&nbsp;&nbsp;/api/login
+&nbsp;&nbsp;&nbsp;&nbsp;/user/login
 
 #### 2. Method
 
@@ -31,7 +31,7 @@
 
 ```javascript
 fetch(
-  "/api/login",
+  "/user/login",
   {
     method: "POST",
     headers: {
@@ -48,7 +48,7 @@ fetch(
 
 #### 1. URL
 
-&nbsp;&nbsp;&nbsp;&nbsp;/api/joinUser
+&nbsp;&nbsp;&nbsp;&nbsp;/user/join
 
 #### 2. Method
 
@@ -74,7 +74,7 @@ fetch(
 
 ```javascript
 fetch(
-  "/api/joinUser",
+  "/user/join",
   {
     method: "POST",
     headers: {
@@ -91,7 +91,7 @@ fetch(
 
 #### 1. URL
 
-&nbsp;&nbsp;&nbsp;&nbsp;/api/deleteUser
+&nbsp;&nbsp;&nbsp;&nbsp;/user/delete
 
 #### 2. Method
 
@@ -115,7 +115,7 @@ fetch(
 
 ```javascript
 fetch(
-  "/api/deleteUser",
+  "/user/delete",
   {
     method: "POST",
     headers: {
