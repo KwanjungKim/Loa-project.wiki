@@ -1,56 +1,41 @@
-**Title**
-----
-  <_Additional information about your API call. Try to use verbs that match both request type (fetching vs modifying) and plurality (one vs multiple)._>
+## Sample API
 
-* **URL**
+ooo를 반환한다.
 
-  <_The URL Structure (path only, no root url)_>
+#### 1. URL
 
-* **Method:**
-  
-  <_The request type_>
+&nbsp;&nbsp;&nbsp;&nbsp;/samples/sample
 
-  `GET` | `POST` | `DELETE` | `PUT`
-  
-*  **URL Params**
+#### 2. Method
 
-   <_If URL params exist, specify them in accordance with name mentioned in URL section. Separate into optional and required. Document data constraints._> 
+&nbsp;&nbsp;&nbsp;&nbsp;`GET`
 
-   **Required:**
- 
-   `id=[integer]`
+#### 3. Request Params
 
-   **Optional:**
- 
-   `photo_id=[alphanumeric]`
+| key | type |
+| --- | --- |
+| test_param | String (required) |
 
-* **Data Params**
+#### 4. Response Data
 
-  <_If making a post request, what should the body payload look like? URL Params rules apply here too._>
+| key | type | value |
+| --- | --- | --- |
+| test_res | String OR Null | 로그인 실패 시 null |
+| resultmodel | Object | |
+| resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
+| resultmodel.message | String | "성공했습니다." (성공 시)<br />"실패했습니다." |
 
-* **Success Response:**
-  
-  <_What should the status code be on success and is there any returned data? This is useful when people need to to know what their callbacks should expect!_>
+#### 5. Sample Call
 
-  * **Code:** 200 <br />
-    **Content:** `{ id : 12 }`
- 
-* **Error Response:**
-
-  <_Most endpoints will have many ways they can fail. From unauthorized access, to wrongful parameters etc. All of those should be liste d here. It might seem repetitive, but it helps prevent assumptions from being made where they should be._>
-
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ error : "Log in" }`
-
-  OR
-
-  * **Code:** 422 UNPROCESSABLE ENTRY <br />
-    **Content:** `{ error : "Email Invalid" }`
-
-* **Sample Call:**
-
-  <_Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable._> 
-
-* **Notes:**
-
-  <_This is where all uncertainties, commentary, discussion etc. can go. I recommend timestamping and identifying oneself when leaving comments here._> 
+```javascript
+fetch(
+  "/samples/sample",
+  {
+    method: "GET",
+    headers: {
+      Content-Type: "application/json",
+    },
+    body: JSON.stringify({ test_param: "abc" })
+  }
+);
+```
