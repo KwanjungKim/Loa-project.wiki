@@ -37,7 +37,7 @@ fetch(
     headers: {
       Content-Type: "application/json",
     },
-    body: JSON.stringify({ user_name: "abc" })
+    body: JSON.stringify({ user_number: "abc" })
   }
 );
 ```
@@ -80,7 +80,49 @@ fetch(
     headers: {
       Content-Type: "application/json",
     },
-    body: JSON.stringify({ user_name: "abc", auth_key: "123aa", memberNo: "3322" })
+    body: JSON.stringify({ user_number: "abc", auth_key: "123aa", memberNo: "3322" })
   }
 );
 ```
+
+## 회원탈퇴
+
+회원 정보를 삭제한다.
+
+#### 1. URL
+
+&nbsp;&nbsp;&nbsp;&nbsp;/api/deleteUser
+
+#### 2. Method
+
+&nbsp;&nbsp;&nbsp;&nbsp;`POST`
+
+#### 3. Request Params
+
+| key | type |
+| --- | --- |
+| user_name | String (required) |
+
+#### 4. Response Data
+
+| key | type | value |
+| --- | --- | --- |
+| resultmodel | Object | |
+| resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
+| resultmodel.message | String | "삭제되었습니다." (성공 시)<br />"존재하지 않는 유저입니다." |
+
+#### 5. Sample Call
+
+```javascript
+fetch(
+  "/api/deleteUser",
+  {
+    method: "POST",
+    headers: {
+      Content-Type: "application/json",
+    },
+    body: JSON.stringify({ user_number: "1234" })
+  }
+);
+```
+
