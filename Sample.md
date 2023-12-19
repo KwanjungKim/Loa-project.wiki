@@ -43,7 +43,7 @@ DB insert 시간 기록
 CURRENT_TIMESTAMP
 DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 
-```java
+```javascript
 <resultMap id="userModelResult" type="loain.backend.model.UserModel">
   <result column="USER_NUMBER" property="userNumber">
 </resultMap>
