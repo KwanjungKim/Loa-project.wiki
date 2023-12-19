@@ -39,6 +39,21 @@ fetch(
   }
 );
 ```
-
+DB insert 시간 기록
 CURRENT_TIMESTAMP
 DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+
+<resultMap id="userModelResult" type="loain.backend.model.UserModel">
+  <result column="USER_NUMBER" property="userNumber">
+</resultMap>
+
+<select id="selectList" parameterType="UserModel" resultMap="userModelResult">
+SELECT
+<if test='"USER_NUMBER".equals(srchType)'>
+  USER_NUMBER AS VAULE
+</if>
+WHERE 1=1
+<if test='"USER_NUMBER".equals(srchType)'>
+  AND USER_NUMBER IS NOT NULL
+  ORDER BY USER_NUMBER
+</if>
