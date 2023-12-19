@@ -43,6 +43,7 @@ DB insert 시간 기록
 CURRENT_TIMESTAMP
 DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
 
+```java
 <resultMap id="userModelResult" type="loain.backend.model.UserModel">
   <result column="USER_NUMBER" property="userNumber">
 </resultMap>
@@ -57,3 +58,4 @@ WHERE 1=1
   AND USER_NUMBER IS NOT NULL
   ORDER BY USER_NUMBER
 </if>
+```
