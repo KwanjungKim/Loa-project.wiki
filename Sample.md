@@ -39,3 +39,5 @@ fetch(
   }
 );
 ```
+
+CURRENT_TIMESTAMP
