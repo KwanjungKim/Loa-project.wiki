@@ -20,10 +20,10 @@
 
 | key | type | value |
 | --- | --- | --- |
-| character_name | String OR Null | 로그인 실패 시 null |
-| resultmodel | Object | |
-| resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
-| resultmodel.message | String | "로그인되었습니다." (성공 시)<br />"회원가입이 필요합니다." |
+| UserModel.character_name | String OR Null | 로그인 실패 시 null |
+| ResultModel | Object | |
+| ResultModel .status | String | "success" (성공 시)<br />"fail" (실패 시) |
+| ResultModel .message | String | "로그인되었습니다." (성공 시)<br />"회원가입이 필요합니다." |
 
 #### 5. Sample Call
 
@@ -64,9 +64,9 @@ fetch(
 
 | key | type | value |
 | --- | --- | --- |
-| resultmodel | Object | |
-| resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
-| resultmodel.message | String | "회원가입되었습니다." (성공 시)<br />"인증번호가 다릅니다."<br />"이미 회원 가입된 계정입니다."<br />"서버오류입니다." |
+| ResultModel | Object | |
+| ResultModel .status | String | "success" (성공 시)<br />"fail" (실패 시) |
+| ResultModel .message | String | "회원가입되었습니다." (성공 시)<br />"인증번호가 다릅니다."<br />"이미 회원 가입된 계정입니다."<br />"서버오류입니다." |
 
 #### 5. Sample Call
 
@@ -105,9 +105,9 @@ fetch(
 
 | key | type | value |
 | --- | --- | --- |
-| resultmodel | Object | |
-| resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
-| resultmodel.message | String | "삭제되었습니다." (성공 시)<br />"존재하지 않는 유저입니다." |
+| ResultModel | Object | |
+| ResultModel .status | String | "success" (성공 시)<br />"fail" (실패 시) |
+| ResultModel .message | String | "삭제되었습니다." (성공 시)<br />"존재하지 않는 유저입니다." |
 
 #### 5. Sample Call
 
