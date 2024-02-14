@@ -47,13 +47,18 @@ fetch(
       Content-Type: "application/json",
     },
     body: JSON.stringify({ 
-      user_number: "abc",
-      user_number: "abc",
-      user_number: "abc",
-      user_number: "abc",
-      user_number: "abc",
-      user_number: "abc",
-      user_number: "abc", 
+      title: "글제목",
+      content: "글내용",
+      user_number: "317829387",
+      raid_leader: "캐릭터이름",
+      proficiency: "숙련도",
+      card_level: "세구빛18",
+      minLevel: 1415,
+      raid_type: "발탄",
+      raid_difficulty: "노말", 
+      raid_date: "2024/02/14 15:15",
+      minGate: 1,
+      maxGate: 2,
     })
   }
 );
