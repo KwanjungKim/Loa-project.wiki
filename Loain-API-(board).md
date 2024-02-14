@@ -89,7 +89,9 @@ fetch(
 | --- | --- | --- |
 | resultmodel | Object | |
 | resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
-| resultmodel.message | String | "게시글이 등록되었습니다." (성공 시)<br />"게시글 등록에 실패했습니다." |
+| resultmodel.message | String | "게시글을 불러왔습니다." (성공 시)<br />"게시글 읽기에 실패했습니다." |
+| resultmodel.boardmodel | Object | |
+| resultmodel.boardmodel.title | String | |
 
 수정필요
 
