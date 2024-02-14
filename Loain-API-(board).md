@@ -17,7 +17,7 @@
 | title | String (required) |
 | content | String (required) |
 | user_number | String (required) |
-| raid_leader | String (required) |
+| character_name | String (required) |
 | proficiency | String (required) |
 | card_level | String (required) |
 | minLevel | int (required) |
@@ -26,8 +26,14 @@
 | raid_date | Date (required) |
 | minGate | int (required) |
 | maxGate | int (required) |
-
-파티원 추가(수정해야함)
+| member1 | String (required) |
+| member2 | String (required) |
+| member3 | String (required) |
+| member4 | String (required) |
+| member5 | String (required) |
+| member6 | String (required) |
+| member7 | String (required) |
+| member8 | String (required) |
 
 #### 4. Response Data
 
@@ -51,7 +57,7 @@ fetch(
       title: "글제목",
       content: "글내용",
       user_number: "317829387",
-      raid_leader: "캐릭터이름",
+      character_name: "작성자",
       proficiency: "숙련도",
       card_level: "세구빛18",
       minLevel: 1415,
@@ -60,6 +66,14 @@ fetch(
       raid_date: "2024/02/14 15:15",
       minGate: 1,
       maxGate: 2,
+      member1: "1파티 1번",
+      member2: "1파티 2번",
+      member3: "1파티 3번",
+      member4: "1파티 4번",
+      member5: "2파티 1번",
+      member6: "2파티 2번",
+      member7: "2파티 3번",
+      member8: "2파티 4번"
     })
   }
 );
