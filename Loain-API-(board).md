@@ -64,3 +64,48 @@ fetch(
   }
 );
 ```
+
+## Read article
+
+게시글 읽기.
+
+#### 1. URL
+
+&nbsp;&nbsp;&nbsp;&nbsp;/board/readarticle
+
+#### 2. Method
+
+&nbsp;&nbsp;&nbsp;&nbsp;`POST`
+
+#### 3. Request Params
+
+| key | type |
+| --- | --- |
+| board_number | int (required) |
+
+#### 4. Response Data
+
+| key | type | value |
+| --- | --- | --- |
+| resultmodel | Object | |
+| resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
+| resultmodel.message | String | "게시글이 등록되었습니다." (성공 시)<br />"게시글 등록에 실패했습니다." |
+
+수정필요
+
+#### 5. Sample Call
+
+```javascript
+fetch(
+  "/user/login",
+  {
+    method: "POST",
+    headers: {
+      Content-Type: "application/json",
+    },
+    body: JSON.stringify({ 
+      board_number: 123
+    })
+  }
+);
+```
