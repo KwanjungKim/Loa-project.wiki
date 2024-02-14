@@ -1,29 +1,40 @@
-## 샘플 API
+## Add article
 
-ooo를 반환한다.
+새로운 게시글 생성.
 
 #### 1. URL
 
-&nbsp;&nbsp;&nbsp;&nbsp;/user/sample
+&nbsp;&nbsp;&nbsp;&nbsp;/board/addarticle
 
 #### 2. Method
 
-&nbsp;&nbsp;&nbsp;&nbsp;`GET`
+&nbsp;&nbsp;&nbsp;&nbsp;`POST`
 
 #### 3. Request Params
 
 | key | type |
 | --- | --- |
-| user_name | String (required) |
+| title | String (required) |
+| content | String (required) |
+| user_number | String (required) |
+| raid_leader | String (required) |
+| proficiency | String (required) |
+| card_level | String (required) |
+| minLevel | int (required) |
+| raid_type | String (required) |
+| raid_difficulty | String (required) |
+| raid_date | Date (required) |
+| minGate | int (required) |
+| maxGate | int (required) |
+
 
 #### 4. Response Data
 
 | key | type | value |
 | --- | --- | --- |
-| character_name | String OR Null | 로그인 실패 시 null |
 | resultmodel | Object | |
 | resultmodel.status | String | "success" (성공 시)<br />"fail" (실패 시) |
-| resultmodel.message | String | "로그인되었습니다." (성공 시)<br />"회원가입이 필요합니다." |
+| resultmodel.message | String | "게시글이 등록되었습니다." (성공 시)<br />"게시글 등록에 실패했습니다." |
 
 #### 5. Sample Call
 
@@ -35,7 +46,15 @@ fetch(
     headers: {
       Content-Type: "application/json",
     },
-    body: JSON.stringify({ user_number: "abc" })
+    body: JSON.stringify({ 
+      user_number: "abc",
+      user_number: "abc",
+      user_number: "abc",
+      user_number: "abc",
+      user_number: "abc",
+      user_number: "abc",
+      user_number: "abc", 
+    })
   }
 );
 ```
