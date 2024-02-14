@@ -27,6 +27,7 @@
 | minGate | int (required) |
 | maxGate | int (required) |
 
++파티원 추가(수정해야함)
 
 #### 4. Response Data
 
